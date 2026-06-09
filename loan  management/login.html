@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Loan Management System | Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Loan Management System</h2>
+
+  <div class="role-box">
+    <button onclick="selectRole('user')">User</button>
+    <button onclick="selectRole('admin')">Admin</button>
+  </div>
+
+  <form id="loginForm" style="display:none;">
+    <h3 id="roleTitle"></h3>
+    <input type="text" id="username" placeholder="Username" required>
+    <input type="password" placeholder="Password" required>
+    <button>Login</button>
+  </form>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>

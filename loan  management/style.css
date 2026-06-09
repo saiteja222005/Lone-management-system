@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(120deg, #1e3c72, #2a5298);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  width: 90%;
+  max-width: 420px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+h2, h3 {
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+}
+
+button {
+  background: #2a5298;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #1e3c72;
+}
+
+.role-box button {
+  width: 48%;
+  margin: 5px 1%;
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 20px;
+  }
+}

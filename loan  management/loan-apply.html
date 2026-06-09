@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Apply Loan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Loan Application</h2>
+
+  <form id="loanForm">
+    <input type="text" placeholder="Full Name" required>
+    <input type="number" placeholder="Loan Amount" required>
+
+    <select required>
+      <option value="">Loan Type</option>
+      <option>Education Loan</option>
+      <option>Personal Loan</option>
+    </select>
+
+    <input type="number" placeholder="Duration (Years)" required>
+    <button type="submit">Submit</button>
+    <button type="button" onclick="goBack()">Back</button>
+  </form>
+
+</div>
+
+<script>
+  document.getElementById("loanForm").addEventListener("submit", function(e) {
+    e.preventDefault(); // stop page reload
+    alert("Loan Application Submitted Successfully");
+    window.location.href = "loan-status.html";
+  });
+
+  function goBack() {
+    window.location.href = "user-dashboard.html";
+  }
+</script>
+
+</body>
+</html>
